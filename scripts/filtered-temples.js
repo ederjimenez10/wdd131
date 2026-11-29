@@ -102,6 +102,8 @@ const largeTemplesAnchor = document.querySelector(".large");
 const smallTemplesAnchor = document.querySelector(".small");
 
 oldTemplesAnchor.addEventListener("click", () => {
+    // homeAnchor.classList.toggle(".active");
+    // oldTemples.classList.toggle(".active");
     let oldTemples = temples.filter(temple => temple.dedicated.includes("18"));
     displayTempleCards(oldTemples);
 });
