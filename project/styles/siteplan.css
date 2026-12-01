@@ -1,0 +1,52 @@
+:root {
+    --main-color: #5C4785;
+    --accent-color: #4ED0DA;
+    --background-white: #FAF9F6;
+    --font-color: #0F1108;
+    --heading-font: "Playfair Display", serif;
+    --paragraph-text: "Jost", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: var(--font-color);
+    font-family: var(--paragraph-text);
+    background-color: var(--background-white);
+}
+
+header {
+    background-color: var(--main-color);
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+header h1 {
+    color: var(--background-white);
+    font-family: var(--heading-font);
+    text-shadow: 2px 2px var(--font-color), 0 0 1rem var(--font-color);
+    border-bottom: 3px solid var(--font-color);
+}
+
+main {
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: .5rem;
+}
+
+section {
+    padding: .5rem;
+}
+
+section h2 {
+    font-family: var(--heading-font);
+    color: var(--main-color);
+    padding: .25rem;
+    /* border-bottom: 3px solid var(--accent-color); */
+}

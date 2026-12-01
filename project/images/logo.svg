@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="canvas-clip">
+      <rect width="512" height="512" rx="256" ry="256"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" rx="256" ry="256" fill="#FAF9F6"  clip-path="url(#canvas-clip)"/>
+  <g clip-path="url(#canvas-clip)">
+    <g transform="rotate(10, 256, 256)">
+      
+      <g transform="translate(134 52) scale(19.208333333333332 19.208333333333332) translate(0 0)"><g fill="none" stroke="#5C4785" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 20a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1zm9.5-10l1.5 8m-9-8h10m-9 8l1.5-8"/><circle cx="12" cy="6" r="4"/></g></g>
+    </g>
+  </g>
+</svg>
