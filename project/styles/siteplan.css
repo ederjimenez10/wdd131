@@ -30,7 +30,7 @@ header h1 {
     color: var(--background-white);
     font-family: var(--heading-font);
     text-shadow: 2px 2px var(--font-color), 0 0 1rem var(--font-color);
-    border-bottom: 3px solid var(--font-color);
+    border-bottom: 3px solid var(--accent-color);
 }
 
 header img {
@@ -49,7 +49,6 @@ section h2 {
     padding: 1rem;
     display: block;
     /* border-bottom: 3px solid var(--accent-color); */
-
 }
 
 .colors {
