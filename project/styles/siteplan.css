@@ -40,13 +40,13 @@ header img {
 
 main {
     margin: 0 auto;
-    padding: .5rem;
+    padding: 2rem;
 }
 
 section h2 {
     font-family: var(--heading-font);
     color: var(--main-color);
-    padding: .25rem;
+    padding: 1rem;
     display: block;
     /* border-bottom: 3px solid var(--accent-color); */
 
@@ -71,10 +71,22 @@ section h2 {
 
 .typo {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-evenly;
+}
+
+.wireframes {
+    display: flex;
+    margin: 0 auto;
+    flex-direction: column;
+    align-items: center;
+}
+
+.wireframes img {
+    padding: 1.5rem 0 0 0;
 }
 
 #purple {
+    box-shadow: 0 0 1rem var(--font-color);
     display: grid;
     padding: 3rem 0 0;
     background-color: var(--main-color);
@@ -83,6 +95,7 @@ section h2 {
 }
 
 #turquoise {
+    box-shadow: 0 0 1rem var(--font-color);
     display: grid;
     padding: 3rem 0 0;
     background-color: var(--accent-color);
@@ -91,6 +104,7 @@ section h2 {
 }
 
 #off-white {
+    box-shadow: 0 0 1rem var(--font-color);
     display: grid;
     padding: 3rem 0 0;
     background-color: var(--background-white);
@@ -99,6 +113,7 @@ section h2 {
 }
 
 #off-black {
+    box-shadow: 0 0 1rem var(--font-color);
     display: grid;
     padding: 3rem 0 0;
     background-color: var(--font-color);
