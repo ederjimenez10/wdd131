@@ -17,29 +17,43 @@ button.addEventListener("click", function () {
         input.value = "";
         input.focus();
 
-        // const li = document.createElement("li");
-        // const deleteButton = document.createElement("button");
 
-        // li.textContent = input.value;
-        // deleteButton.textContent = "❌";
-        // deleteButton.setAttribute("aria-label", "Remove");
-        // deleteButton.setAttribute("id", "close-button");
-
-        // li.append(deleteButton);
-        // list.append(li);
-
-        // deleteButton.addEventListener("click", function () {
-        //     list.removeChild(li);
-        //     input.focus();
-        // });
-
-        // input.value = "";
-        // input.focus();
     } else {
         // console.log("You cannot enter an empty chapter.");
         input.focus();
     }
 });
+
+function displayList(item) {
+
+    const li = document.createElement("li");
+    const deleteButton = document.createElement("button");
+
+    li.textContent = item; // maybe item.value here?
+    deleteButton.textContent = "❌";
+    deleteButton.setAttribute("aria-label", "Remove");
+    deleteButton.setAttribute("id", "close-button");
+
+    li.append(deleteButton);
+    list.append(li);
+
+    deleteButton.addEventListener("click", function () {
+        list.removeChild(li);
+        deleteChapter(li.textContent);
+        input.focus();
+    });
+
+    input.value = "";
+    input.focus();
+}
+
+function setChapterList() {
+    localStorage.setItem("myFavBomList", JSON.stringify(chaptersArray));
+}
+
+function getChapterList() {
+    return JSON.parse(localStorage.getItem("myFavBomList"));
+}
 
 
 
