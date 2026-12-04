@@ -14,31 +14,58 @@
 
     <main>
         <form action="review.html" method="get">
+
+            <!-- Product Name -->
+            <label for="product-selection">Product Name</label>
             <select name="product-selection" id="product-selection" required="required">
                 <option disabled selected>Select a Product...</option>
             </select>
-            <div class="star-rating">
-                <input type="radio" name="stars" value="5" id="star-five" required>
-                <label for=""></label>
 
-                <input type="radio" name="stars" value="4" id="star-four" required>
-                <label for=""></label>
+            <!-- Star Rating -->
+            <div class="star-rating">Overall Rating</div>
+            <input type="radio" name="stars" value="5" id="star-five" required>
+            <label for=""></label>
 
-                <input type="radio" name="stars" value="3" id="star-three" required>
-                <label for=""></label>
+            <input type="radio" name="stars" value="4" id="star-four" required>
+            <label for=""></label>
 
-                <input type="radio" name="stars" value="2" id="star-two" required>
-                <label for=""></label>
+            <input type="radio" name="stars" value="3" id="star-three" required>
+            <label for=""></label>
 
-                <input type="radio" name="stars" value="1" id="star-one" required>
-                <label for=""></label>
-            </div>
+            <input type="radio" name="stars" value="2" id="star-two" required>
+            <label for=""></label>
 
+            <input type="radio" name="stars" value="1" id="star-one" required>
+            <label for=""></label>
+
+            <!-- Date of Installation -->
             <label for="installation">Date of Installation</label>
             <input type="date" id="installation" name="installation" required>
-            
-            
 
+            <!-- Useful Features -->
+            <label for=""></label>
+            <input type="checkbox" name="durability" id="durability" value="yes">
+
+            <label for=""></label>
+            <input type="checkbox" name="use" id="use" value="yes">
+
+            <label for=""></label>
+            <input type="checkbox" name="performance" id="performance" value="yes">
+
+            <label for=""></label>
+            <input type="checkbox" name="design" id="design" value="yes">
+
+            <!-- Written Review -->
+            <label for="review">Written Review</label>
+            <!-- This one may need a span tag for the optional blue letters -->
+            <input type="text" id="review" name="review">
+
+            <!-- User Name -->
+            <label for="name">Your Name</label> <!-- This one may need a span tag for the optional blue letters -->
+            <input type="text" id="name" name="username">
+
+            <!-- Submission Button -->
+            <input type="submit" value="Leave Your Review">
         </form>
     </main>
 
