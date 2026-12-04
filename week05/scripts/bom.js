@@ -8,7 +8,6 @@ chaptersArray.forEach(chapter => {
     displayList(chapter);
 });
 
-
 button.addEventListener("click", function () {
     if (input.value.trim() !== "") {
         displayList(input.value);
@@ -29,7 +28,7 @@ function displayList(item) {
     const li = document.createElement("li");
     const deleteButton = document.createElement("button");
 
-    li.textContent = item; // maybe item.value here?
+    li.textContent = item;
     deleteButton.textContent = "❌";
     deleteButton.setAttribute("aria-label", "Remove");
     deleteButton.setAttribute("id", "close-button");
@@ -45,21 +44,21 @@ function displayList(item) {
 
     input.value = "";
     input.focus();
-}
+};
 
 function setChapterList() {
     localStorage.setItem("myFavBomList", JSON.stringify(chaptersArray));
-}
+};
 
 function getChapterList() {
     return JSON.parse(localStorage.getItem("myFavBomList"));
-}
+};
 
 function deleteChapter(chapter) {
     chapter = chapter.slice(0, chapter.length - 1);
     chaptersArray = chaptersArray.filter((item) => item !== chapter);
     setChapterList();
-}
+};
 
 
 

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <h1>Product Review</h1>
+    </header>
+
+    <main>
+        <form action="review.html" method="get">
+            <select name="product-selection" id="product-selection" required="required">
+                <option disabled selected>Select a Product...</option>
+            </select>
+            <div class="star-rating">
+                <input type="radio" name="stars" value="5" id="star-five" required>
+                <label for=""></label>
+
+                <input type="radio" name="stars" value="4" id="star-four" required>
+                <label for=""></label>
+
+                <input type="radio" name="stars" value="3" id="star-three" required>
+                <label for=""></label>
+
+                <input type="radio" name="stars" value="2" id="star-two" required>
+                <label for=""></label>
+
+                <input type="radio" name="stars" value="1" id="star-one" required>
+                <label for=""></label>
+            </div>
+
+            <label for="installation">Date of Installation</label>
+            <input type="date" id="installation" name="installation" required>
+            
+            
+
+        </form>
+    </main>
+
+    <footer>
+        <p><span id="current-year"></span> Eder Jiménez R. - Venezuela</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>
