@@ -8,7 +8,6 @@
     <meta name="description" content="This is my product review form for week five from WDD 131">
     <meta name="author" content="Eder Jiménez R.">
     <link rel="stylesheet" href="styles/form.css">
-    <link rel="stylesheet" href="styles/form-large.css">
     <script src="scripts/form.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,46 +31,66 @@
             </select>
 
             <!-- Star Rating -->
-            <div class="star-rating">Overall Rating</div>
-            <input type="radio" name="stars" value="5" id="star-five" required>
-            <label for=""></label>
-
-            <input type="radio" name="stars" value="4" id="star-four" required>
-            <label for=""></label>
-
-            <input type="radio" name="stars" value="3" id="star-three" required>
-            <label for=""></label>
-
-            <input type="radio" name="stars" value="2" id="star-two" required>
-            <label for=""></label>
-
-            <input type="radio" name="stars" value="1" id="star-one" required>
-            <label for=""></label>
+            <p>Overall Rating</p>
+            <div class="star-rating">
+                <div>
+                    <label for="star-one">⭐</label>
+                    <input type="radio" name="stars" value="1" id="star-one" required>
+                    
+                </div>
+                <div>
+                    <label for="star-two">⭐⭐</label>
+                    <input type="radio" name="stars" value="2" id="star-two" required>
+                    
+                </div>
+                <div>
+                    <label for="star-three">⭐⭐⭐</label>
+                    <input type="radio" name="stars" value="3" id="star-three" required>
+                </div>
+                <div>
+                    <label for="star-four">⭐⭐⭐⭐</label>
+                    <input type="radio" name="stars" value="4" id="star-four" required>
+                </div>
+                <div>
+                    <label for="star-five">⭐⭐⭐⭐⭐</label>
+                    <input type="radio" name="stars" value="5" id="star-five" required>
+                </div>
+            </div>
 
             <!-- Date of Installation -->
             <label for="installation">Date of Installation</label>
             <input type="date" id="installation" name="installation" required>
 
             <!-- Useful Features -->
-            <label for="">Durability</label>
-            <input type="checkbox" name="durability" id="durability" value="yes">
-
-            <label for="">Ease of Use</label>
-            <input type="checkbox" name="use" id="use" value="yes">
-
-            <label for="">Performance</label>
-            <input type="checkbox" name="performance" id="performance" value="yes">
-
-            <label for="">Design</label>
-            <input type="checkbox" name="design" id="design" value="yes">
+            <div>
+                <p>Which features did you find useful in the product?</p>
+                <i>(Check all that apply)</i>
+                <div>
+                    <input type="checkbox" name="durability" id="durability" value="yes">
+                    <label for="durability">Durability</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="use" id="use" value="yes">
+                    <label for="use">Ease of Use</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="performance" id="performance" value="yes">
+                    <label for="performance">Performance</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="design" id="design" value="yes">
+                    <label for="design">Design</label>
+                </div>
+            </div>
 
             <!-- Written Review -->
-            <label for="review">Written Review</label>
+            <label for="review">Written Review <span>(Optional)</span></label>
             <!-- This one may need a span tag for the optional blue letters -->
             <input type="text" id="review" name="review">
 
             <!-- User Name -->
-            <label for="name">Your Name</label> <!-- This one may need a span tag for the optional blue letters -->
+            <label for="name">Your Name <span>(Optional)</span></label>
+            <!-- This one may need a span tag for the optional blue letters -->
             <input type="text" id="name" name="username">
 
             <!-- Submission Button -->
