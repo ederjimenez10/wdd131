@@ -1,0 +1,47 @@
+:root {
+    --heading-font: "Old Standard TT", serif;
+    --body-font: "Fira Sans", sans-serif;
+    --bg-white: azure;
+    --main-color: navy;
+    --second-color: blue;
+    --accent-color: peachpuff;
+    --second-accent: orange;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--body-font);
+    background-color: var(--bg-white);
+}
+
+header,
+footer {
+    background-color: var(--second-color);
+    padding: 2rem;
+    text-align: center;
+    color: var(--bg-white);
+}
+
+main {
+    padding: 1rem 0;
+}
+
+form {
+    background-color: var(--accent-color);
+    padding: 1rem;
+}
+
+form>label {
+    padding-top: 1rem;
+}
+
+form input[type="text"],
+form input[type="date"],
+form select {
+    display: block;
+}
