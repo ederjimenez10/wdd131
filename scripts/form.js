@@ -41,6 +41,7 @@ const select = document.querySelector("#product-selection");
 products.forEach(product => {
     const option = document.createElement("option");
     option.textContent = product.name;
+    option.setAttribute("id", product.id);
     select.append(option);
     // const product = product.name;
 });

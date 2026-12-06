@@ -107,6 +107,14 @@ form input[name="review"] {
     padding: 1.5rem;
 }
 
+form input:required {
+    border-right: 1px 1px 4px red;
+}
+
+form input:required:valid {
+    border-right: 1px 1px 4px green;
+}
+
 .star-rating {
     display: flex;
     gap: 1rem;
