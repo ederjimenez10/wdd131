@@ -6,13 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jordan River Chess Club - Notable Chess Players</title>
     <meta name="description"
-        content="A community-driven chess website for entusiasts located in the West Jordan, UT area.">
+        content="Subscription form for our weekly newsletter, including tournament highlights, local tournament leaderboard, etc.">
     <meta name="author" content="Eder Jimenez R.">
     <link rel="stylesheet" href="styles/home.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Jost&family=Playfair+Display&display=swap" rel="stylesheet">
-    <script src="scripts/notable-players.js" defer></script>
+    <script src="scripts/news.js" defer></script>
 </head>
 
 <body>
@@ -30,11 +30,38 @@
     </header>
 
     <main>
-        <h2></h2>
+        <h2>Subscribe to our Newsletter!</h2>
+        <p>Stay up-to-date with the latest news, local tournament highlights, and current leaderboard by entering your
+            information below.</p>
         <!-- I need to add a paragraph explaining what they're subscribing to. -->
         <form action="thanks.html" method="get">
             <!-- Form goes here -->
+            <label for="fname">Name: </label>
+            <input type="text" name="fname" id="fname" required>
+            <label for="email">Email: </label>
+            <input type="email" name="email" id="email" required>
 
+            <label for="elo-rating">ELO Rating:</label>
+            <input type="range" name="elo-rating" id="elo-rating" min="1000" max="2500" value="0" list="range-values">
+            <datalist id="range-values">
+                <option value="1000"> &#8707 1000</option>
+                <option value="1200">1200</option>
+                <option value="1400">1400</option>
+                <option value="1600">1600</option>
+                <option value="1800">1800</option>
+                <option value="2000">2000</option>
+                <option value="2200">2200</option>
+                <option value="2300">2300</option>
+                <option value="2400">2400</option>
+                <option value="2500">2500+</option>
+            </datalist>
+            <input type="checkbox" name="tournament" id="tournament" checked>
+            <label for="tournament">I want to participate in tournaments</label>
+
+            <label for="comments">Leave us a comment</label>
+            <textarea name="comments" id="comments" placeholder="Any comment or opinion on chess players, rules, etc."></textarea>
+
+            <input type="submit" value="Get Your Subscription!">
         </form>
     </main>
 
