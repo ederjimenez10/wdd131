@@ -60,20 +60,44 @@ footer {
     color: var(--background-white);
 }
 
-/* #menu {
+.notable-players {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+    grid-gap: 15px;
+    padding: 1rem;
+}
+
+.notable-players img {
+    width: 175px;
+    height: 250px;
+    object-fit: cover;
+    box-shadow: 0 0 .25rem var(--second-background);
+    margin: 10px auto;
+}
+
+.notable-players section {
+    background-color: var(--primary-color);
+    border: thin solid var(--second-background);
+}
+
+.open a {
+    display: block;
+}
+
+#menu {
     position: absolute;
     top: 2rem;
     right: 2rem;
     font-size: 2.75rem;
     border: 0;
     background: none;
-    color: black;
+    color: var(--background-white);
 }
 
 #menu::before {
-    content: "≣";
+    content: "≡";
 }
 
 #menu.open::before {
     content: "⨉";
-} */
+}

@@ -8,8 +8,8 @@ document.getElementById("lastModified").textContent = `Last Modified: ${document
 
 
 // Mobile device hamburguer button navigation
-// const hamburgerButton = document.querySelector("#menu");
-// const navigation = document.querySelector(".navigation");
+const hamburgerButton = document.querySelector("#menu");
+const navigation = document.querySelector(".navigation");
 
 const notablePlayers = [
     {
