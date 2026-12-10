@@ -156,29 +156,56 @@ const notablePlayers = [
 
 const playersContainer = document.querySelector(".notable-players");
 
-notablePlayers.forEach((player) => {
-    let playerCard = document.createElement("section");
-    let title = document.createElement("h3");
-    let location = document.createElement("p");
-    let birthYear = document.createElement("p");
-    let peakRating = document.createElement("p");
-    let image = document.createElement("img");
+displayChessPlayers(notablePlayers);
 
-    title.textContent = player.playerName;
-    location.innerHTML = `<span class="data">Location:</span> ${player.country}`;
-    birthYear.innerHTML = `<span class="data">Year of birth:</span> ${player.yearOfBirth}`;
-    peakRating.innerHTML = `<span class="data">Peak Rating:</span> ${player.peakRating}`;
-    image.setAttribute("src", player.image);
-    image.setAttribute("alt", `Illustration from ${player.playerName} created using generative AI for non-commercial educational purposes.`);
-    image.setAttribute("loading", "lazy");
+const allFilter = document.querySelector(".all");
+const pioneersFilter = document.querySelector(".pioneers");
+const modernFilter = document.querySelector(".modern");
+const highestRatingFilter = document.querySelector(".highest-rating");
 
-    // I still need to add pictures here, like the references from my images folder
-
-    playerCard.appendChild(title);
-    playerCard.appendChild(location);
-    playerCard.appendChild(birthYear);
-    playerCard.appendChild(peakRating);
-    playerCard.appendChild(image);
-
-    document.querySelector(".notable-players").appendChild(playerCard);
+allFilter.addEventListener("click", () => {
+    displayChessPlayers(notablePlayers);
 });
+
+pioneersFilter.addEventListener("click", () => {
+    let pioneers = notablePlayers.filter(player => parseInt(player.yearOfBirth) <= 1970);
+    displayChessPlayers(pioneers);
+});
+
+modernFilter.addEventListener("click", () => {
+    let modern = notablePlayers.filter(player => parseInt(player.yearOfBirth) >= 1980);
+    displayChessPlayers(modern);
+});
+
+highestRatingFilter.addEventListener("click", () => {
+    let highestRating = notablePlayers.filter(player => parseInt(player.peakRating) >= 2800);
+    displayChessPlayers(highestRating);
+});
+
+function displayChessPlayers(playersArray) {
+    document.querySelector(".notable-players").innerHTML = "";
+    playersArray.forEach((player) => {
+        let playerCard = document.createElement("section");
+        let title = document.createElement("h3");
+        let location = document.createElement("p");
+        let birthYear = document.createElement("p");
+        let peakRating = document.createElement("p");
+        let image = document.createElement("img");
+
+        title.textContent = player.playerName;
+        location.innerHTML = `<span class="data">Location:</span> ${player.country}`;
+        birthYear.innerHTML = `<span class="data">Year of birth:</span> ${player.yearOfBirth}`;
+        peakRating.innerHTML = `<span class="data">Peak Rating:</span> ${player.peakRating}`;
+        image.setAttribute("src", player.image);
+        image.setAttribute("alt", `Illustration from ${player.playerName} created using generative AI for non-commercial educational purposes.`);
+        image.setAttribute("loading", "lazy");
+
+        playerCard.appendChild(title);
+        playerCard.appendChild(location);
+        playerCard.appendChild(birthYear);
+        playerCard.appendChild(peakRating);
+        playerCard.appendChild(image);
+
+        document.querySelector(".notable-players").appendChild(playerCard);
+    });
+};
