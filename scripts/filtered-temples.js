@@ -74,21 +74,21 @@ const temples = [
         templeName: "Caracas Venezuela",
         location: "Caracas, Venezuela",
         dedicated: "2000, August, 20",
-        area: "15332",
+        area: 15332,
         imageUrl: "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/caracas-venezuela/400x225/caracas_venezuela_temple_detail_1691066_2400x1200.jpg"
     },
     {
         templeName: "Monterrey Mexico",
         location: "Monterrey, Mexico",
         dedicated: "2002, April, 28",
-        area: "16498",
+        area: 16498,
         imageUrl: "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/monterrey-mexico/400x400/monterrey-mexico-temple-lds-126690-wallpaper.jpg"
     },
     {
         templeName: "Jordan River Utah",
         location: "South Jordan, Utah, United States",
         dedicated: "1981, November, 16",
-        area: "148236",
+        area: 148236,
         imageUrl: "https://www.churchofjesuschrist.org/imgs/87cb982259d1103385e7d2a0e07f41a0954eb4f8/full/500%2C/0/default"
     }
 ];

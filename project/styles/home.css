@@ -1,0 +1,79 @@
+:root {
+    --main-color: #5C4785;
+    --accent-color: #4ED0DA;
+    --background-white: #FAF9F6;
+    --second-background: #E8D5B5;
+    --font-color: #0F1108;
+    --heading-font: "Playfair Display", serif;
+    --paragraph-text: "Jost", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: var(--font-color);
+    font-family: var(--paragraph-text);
+    background-color: var(--background-white);
+}
+
+header {
+    background-color: var(--main-color);
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+header h1 {
+    color: var(--background-white);
+    font-family: var(--heading-font);
+    text-shadow: 2px 2px var(--font-color), 0 0 1rem var(--font-color);
+    border-bottom: 3px solid var(--accent-color);
+}
+
+header img {
+    width: 50px;
+    margin: 0 1rem;
+}
+
+main {
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+section h2 {
+    font-family: var(--heading-font);
+    color: var(--main-color);
+    padding: 1rem;
+    display: block;
+    /* border-bottom: 3px solid var(--accent-color); */
+}
+
+
+footer {
+    background-color: var(--main-color);
+    padding: 1.5rem;
+    text-align: center;
+    color: var(--background-white);
+}
+
+/* #menu {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    font-size: 2.75rem;
+    border: 0;
+    background: none;
+    color: black;
+}
+
+#menu::before {
+    content: "≣";
+}
+
+#menu.open::before {
+    content: "⨉";
+} */

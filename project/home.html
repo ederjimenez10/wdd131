@@ -4,47 +4,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jordan River Chess Club Home Page</title>
+    <title>Jordan River Chess Club - Home Page</title>
     <meta name="description"
         content="A community-driven chess website for entusiasts located in the West Jordan, UT area.">
     <meta name="author" content="Eder Jimenez R.">
-    <link rel="stylesheet" href="styles/siteplan.css">
+    <link rel="stylesheet" href="styles/home.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Jost&family=Playfair+Display&display=swap" rel="stylesheet">
+    <script src="scripts/home.js" defer></script>
 </head>
 
 <body>
     <header>
         <img src="images/logo.svg" alt="Jordan River Chess Club logo.">
         <h1>Jordan River Chess Club</h1>
+        <button id="menu" aria-label="Close menu"></button>
         <nav>
             <ul class="navigation">
-                <li>Home</li>
-                <li>News</li>
-                <li>Chess Players</li>
+                <li><a href="#">Home</a></li>
+                <li><a href="">News</a></li>
+                <li><a href="">Chess Players</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <h2>Chess Openings</h2>
+        <div>
+            <h2>Chess Openings</h2>
+            <p>Learn more about them by clicking on the following: </p>
+        </div>
         <div class="opening-cards">
             <section>
-                <h3>Caro-Kann</h3>
+                <a href="#nimzo">
+                    <img src="images/caro-kann-opening.png" alt="Caro-Kann chess opening first 2 moves." loading="lazy">
+                    <h3 id="caro-kann">Caro-Kann</h3>
+                </a>
                 <div class="opening-hidden">
-                    <p></p>
+                    <p>The Caro-Kann Defense is known above all for its solidity. The defining move, 1...c6, is the
+                        fourth most popular reply
+                        to 1.e4 and nearly twice as common as the number five move. It prepares for 2...d5 without
+                        blocking in the light-squared
+                        bishop, which is considered the main drawback of its cousin the French Defense (1.e4 e6). A
+                        standby for positional
+                        players at almost every level, the Caro-Kann was a particular favorite of world champion GM
+                        Anatoly Karpov.
+                    </p>
                 </div>
             </section>
             <section>
+                <img src="images/queens-opening.png" alt="Queen's Gambit chess opening first 3 moves." loading="lazy">
                 <h3>Queen's Gambit</h3>
                 <div class="opening-hidden">
-                    <p></p>
+                    <p>The Queen's Gambit is one of the oldest and most reputable 1.d4 openings for White. Unlike 1.e4
+                        openings, the Queen's
+                        Gambit usually evolves into a strategic game rather than an all-out tactical battle. Despite
+                        being around for centuries,
+                        this opening is still one of the cornerstones of every elite players' repertoire. It's also an
+                        excellent choice for
+                        beginners and intermediate players.</p>
                 </div>
             </section>
             <section>
-                <h3>Nimzo-Indian</h3>
+                <a href="#caro-kann">
+                    <img src="images/nimzo-opening.png" alt="Nimzo-Indian chess opening first 6 moves.">
+                    <h3 id="nimzo">Nimzo-Indian</h3>
+                </a>
                 <div class="opening-hidden">
-                    <p></p>
+                    <p>The Nimzo-Indian Defense (often called "the Nimzo" for short) is considered one of Black's best
+                        responses to White's
+                        1.d4 opener. Black often gives up the bishop pair, but in exchange receives the better pawn
+                        structure and easy
+                        development. Black will also try to keep the position closed, while White seeks to open up the
+                        center for the two
+                        bishops.</p>
                 </div>
             </section>
         </div>
@@ -52,6 +84,7 @@
     <footer>
         <p><span id="current-year"></span> Eder Jiménez R. - Venezuela</p>
         <p id="lastModified"></p>
+        <!-- Non-styled reference page where I'll cite all images and text from other sources,  -->
     </footer>
 </body>
 
