@@ -1,0 +1,31 @@
+@media (min-width: 700px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav .navigation {
+        display: flex;
+        justify-content: space-evenly;
+        background-color: black;
+    }
+
+    .navigation a {
+        color: white;
+        border: none;
+        display: block;
+    }
+
+    .navigation a:hover {
+        background-color: azure;
+        color: black;
+        box-shadow: 0 0 1rem azure;
+        border-radius: 0%;
+        text-decoration: underline solid var(--primary-color);
+    }
+
+    #menu {
+        display: none;
+    }
+}

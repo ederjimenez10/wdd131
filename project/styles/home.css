@@ -80,6 +80,21 @@ footer {
     border: thin solid var(--second-background);
 }
 
+nav .navigation {
+    margin: 0 auto;
+    list-style: none;
+}
+
+.navigation a {
+    display: none;
+    padding: 1rem;
+    margin: 0 1rem;
+    text-align: center;
+    color: var(--background-white);
+    border: 1px solid var(--primary-color);
+    border-radius: .5rem;
+}
+
 .open a {
     display: block;
 }

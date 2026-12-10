@@ -11,6 +11,11 @@ document.getElementById("lastModified").textContent = `Last Modified: ${document
 const hamburgerButton = document.querySelector("#menu");
 const navigation = document.querySelector(".navigation");
 
+hamburgerButton.addEventListener("click", () => {
+    hamburgerButton.classList.toggle("open");
+    navigation.classList.toggle("open");
+});
+
 const notablePlayers = [
     {
         playerName: "Magnus Carlsen",
